@@ -1,0 +1,30 @@
+use('tienda')
+
+db.users.insertMany([
+    {
+        name: 'Juan',
+        address:{
+            street: 'Cl 122',
+            city: 'Apartadó',
+            zip: 11223
+        },
+        shipping:{
+            street: 'Cl 432',
+            city: 'Apartadó',
+            zip: 11223
+        }
+    },
+    {
+        name: 'Maria',
+        address:{
+            street: 'Cl 23',
+            city: 'Turbo',
+            zip: 22333
+        },
+        shipping:{
+            street: 'Cl 432',
+            city: 'Apartadó',
+            zip: 11223
+        }
+    }
+])

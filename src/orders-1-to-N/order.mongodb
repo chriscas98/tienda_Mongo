@@ -1,0 +1,30 @@
+use('tienda')
+
+db.createCollection('order',{
+    validator:{
+        $jsonSchema:{
+            bsonType: 'object',
+            required: ['customerId','product'],
+            properties:{
+                customerId:{
+                    bsonType: 'objectId'
+                },
+                product:{
+                    bsonType: 'array',
+                    minItems: 1,
+                    items:{
+                        bsonType: 'object',
+                        properties:{
+                            name:{
+                                bsonType: 'string'
+                            },
+                            price:{
+                                bsonType: 'number'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+})

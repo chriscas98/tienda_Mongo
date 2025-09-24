@@ -1,0 +1,30 @@
+use('tienda')
+
+db.createCollection('storeDetails',{
+    validator:{
+        $jsonSchema:{
+            bsonType: 'object',
+            required:['storeId'],
+            properties:{
+                storeId:{
+                    bsonType:'string'
+                },
+                description:{
+                    bsonType:'string'
+                },
+                manager:{
+                    bsonType: 'object',
+                    properties:{
+                        name:{
+                            bsonType:'string'
+                        },
+                        cellphone:{
+                            bsonType:'number'
+                        },
+                    }
+                }
+                
+            }
+        }
+    }
+})

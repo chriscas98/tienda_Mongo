@@ -1,0 +1,21 @@
+use('tienda')
+db.users.find()
+db.order.find()
+
+db.users.aggregate([
+
+    {
+        $match:{
+            _id: ObjectId('68c48846e57bd2799098031f')
+        }
+    },
+
+    {
+        $lookup: {
+            from: 'order',
+            localField: '_id',
+            foreignField: 'customerId',
+            as: 'Orders'
+        }
+    }
+])

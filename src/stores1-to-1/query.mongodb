@@ -1,0 +1,16 @@
+use('tienda')
+
+db.stores.findOne({storeId: 'ST001'})
+db.storeDetails.findOne({storeId: 'ST001'})
+
+db.stores.aggregate([
+    {
+        $lookup: {
+          from: 'storeDetails',
+          localField: 'storeId',
+          foreignField: 'storeId',
+          as: 'details'
+        }
+    }
+])
+

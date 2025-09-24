@@ -1,0 +1,16 @@
+use ('tienda')
+
+db.stores.insertOne({
+    storeId: 'ST001',
+    name: 'Central',
+    address: 'Cr 65'
+})
+
+db.storeDetails.insertOne({
+    storeId: 'ST001',
+    description:'Sede principal',
+    manager:{
+        name: 'Pepe',
+        cellphone: 4324234
+    }
+})

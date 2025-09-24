@@ -1,0 +1,11 @@
+use('tienda')
+
+db.order.insertOne({
+    customerId: ObjectId('68c48846e57bd27990980320'),
+    product: [
+        {
+            name: 'Lavadora',
+            price: 1400000
+        }
+    ]
+})
