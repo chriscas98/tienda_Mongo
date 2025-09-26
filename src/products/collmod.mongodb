@@ -1,0 +1,29 @@
+use('tienda')
+
+db.getCollectionInfos()
+
+db.runCommand({
+    collMod: 'products',
+    validator:{
+        $jsonSchema:{
+            bsonType: 'object',
+            required:['name', 'price'],
+            properties:{
+                name:{
+                    bsonType: 'string'
+                },
+                price:{
+                    bsonType: 'number'
+                },
+                storesId:{
+                    bsonType: 'array',
+                    minItems: 1,
+                    items:{
+                        bsonType: 'objectId'
+                    }
+                }
+            }
+        }
+    }
+    
+})

@@ -1,16 +1,17 @@
 use ('tienda')
 
 db.stores.insertOne({
-    storeId: 'ST001',
+    storeId: 'ST003',
     name: 'Central',
-    address: 'Cr 65'
+    address: 'Cr 65',
+    productsId: [ObjectId("68d450ca5f27dde6fcbbc71a"), ObjectId("68d450ca5f27dde6fcbbc71b"),ObjectId("68d450ca5f27dde6fcbbc71c"),ObjectId("68d450ca5f27dde6fcbbc71d")]
 })
 
 db.storeDetails.insertOne({
-    storeId: 'ST001',
+    storeId: 'ST003',
     description:'Sede principal',
     manager:{
-        name: 'Pepe',
+        name: 'Juan',
         cellphone: 4324234
     }
 })

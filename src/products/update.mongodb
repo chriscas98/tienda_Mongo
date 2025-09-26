@@ -1,0 +1,13 @@
+use('tienda')
+
+db.products.updateOne(
+    {
+        _id: ObjectId('68d450ca5f27dde6fcbbc71a')
+
+    },
+    {
+        $set:{
+            storesId: [ObjectId('68d451efc5794373f682784c'), ObjectId('68d452e74e963a426ed325ed')]
+        }
+    }
+)

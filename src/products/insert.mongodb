@@ -1,0 +1,20 @@
+use('tienda')
+
+db.products.insertMany([
+    {
+        name: 'Agua',
+        price: 2000
+    },
+    {
+        name: 'Papitas',
+        price: 2700
+    },
+    {
+        name: 'Helado',
+        price: 3000
+    },
+    {
+        name: 'Panela',
+        price: 2200
+    }
+])
